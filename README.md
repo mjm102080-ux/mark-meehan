@@ -1,37 +1,44 @@
-# mark-meehan## 👋 Hi, I'm Mark
+# mark-meehan## ## 👋 Hi, I'm Mark Meehan
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mark-james-meehan)
-[![Email](https://img.shields.io/badge/Email-mjm102080%40gmail.com-red?style=flat&logo=gmail&logoColor=white)](mailto:mjm102080@gmail.com)
-[![Location](https://img.shields.io/badge/Location-Colorado%20Springs%2C%20CO-green?style=flat&logo=googlemaps&logoColor=white)](#)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mark-james-meehan)
+[![Resume](https://img.shields.io/badge/Resume-View-4285F4?style=flat&logo=googledocs&logoColor=white)](https://docs.google.com/document/d/1XR_mjGtknHVrJ_hst-w4OWupGMXUbP6l22CTn3fN3zw/edit?usp=sharing)
+[![Email](https://img.shields.io/badge/Email-mjm102080%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:mjm102080@gmail.com)
+![Location](https://img.shields.io/badge/Location-Colorado%20Springs%2C%20CO-34A853?style=flat&logo=googlemaps&logoColor=white)
 
-I'm an aspiring **Business Intelligence & Data Analytics** professional with a background that spans operations management, sales, hospitality, and business development. After years of leading teams and running day-to-day operations, I'm now channeling that experience into data — learning to turn messy numbers into clear stories that drive better decisions.
+I'm a **BI & Data Analyst** with 10+ years of business operations, sales, and hospitality leadership experience, now focused on turning data into business decisions. I bring operator-level context to analytics — I've actually run the businesses behind the numbers, so I know what a dashboard needs to *do* for the person reading it.
 
-I'm currently completing **Business Intelligence and Data Analytics certificates through TripleTen Bootcamp** while finishing a **B.A. in Psychology** at Colorado Christian University. I bring a problem-solver's mindset, a communicator's clarity, and a genuine curiosity about *why* the data looks the way it does.
+I'm completing a **Business Intelligence Analytics certificate through TripleTen Bootcamp** while finishing a **B.S. in Psychology**. My approach blends a problem-solver's curiosity with a communicator's clarity: I like finding *why* the data looks the way it does, then making that story easy for anyone to follow.
 
-### 🔧 What I'm working with
+### 🔧 Tech Skills
 
-- **Languages & Querying:** SQL, Python
-- **Visualization & BI:** Tableau, Power BI
-- **Analysis:** Data cleaning, dashboard design, statistics, exploratory analysis
-- **Strengths I bring from past work:** communication, time management, operations, problem-solving
+- **Querying & Languages:** SQL (joins, aggregations, subqueries), Python (Pandas, NumPy)
+- **BI & Visualization:** Tableau (dashboards, calculated fields), Power BI (DAX, data modeling)
+- **Spreadsheets:** Excel (pivot tables, formulas, VLOOKUP)
+- **Core skills:** data cleaning, data visualization, Git/GitHub
 
-### 📊 What I've been building
+### 📊 Featured Projects
 
-During my learning journey I've completed several hands-on projects, including a **Tableau Superstore returns analysis** (dashboards, presentation scripts, and CEO-facing deliverables) and a **Manhattan Airbnb market analysis**. I also completed an externship applying analytics skills to real-world data. You can explore these in my repositories below.
+- **[Superstore Sales & Returns Analysis (Tableau Public)](https://public.tableau.com/app/profile/mark.meehan/viz/Sprint5Superstore/Story12?publish=yes)** — an interactive Tableau story analyzing a national retail dataset to uncover what drives returns and profitability across categories, regions, and customer segments.
+- **[Juniper House Operations Dashboard (Excel)](https://1drv.ms/x/c/e925e84829de8f4a/IQC6YZSJa--LT7Gtod8AhMMEAS2B2idB8cQjywaJFNhzwiE?e=c6f4aF)** — an interactive dashboard tracking real revenue, expenses, and occupancy for a live small business I co-own.
+- **[Emmaus Bible Companion App](https://emmausapps.netlify.app/)** — a voice-first, AI-powered Scripture companion I built and launched on the Apple App Store; this is its landing page.
 
-### 🌱 A bit more about me
+I'm always eager to take on **outsourcing and collaborative projects** — I learn fast, communicate clearly, and care about delivering work that's actually useful.
 
-- 🤝 I'm eager to take on **outsourcing and collaborative projects** — I learn fast and communicate clearly.
-- 🏂 Outside of work I love snowboarding, cooking, and traveling.
-- 🐕 I'm a dog person, and you'll usually find one nearby while I'm working.
-- 🎯 My goal: use data and technology to help organizations and people make better decisions.
+### 🌱 A Few Fun Facts
 
-### 📫 Let's connect
+- 🏂 I love snowboarding, cooking, and traveling.
+- 🐕 I'm a dog person — there's usually one nearby while I work.
+- ⛪ My faith is central to who I am, and I'm passionate about using technology at the intersection of faith, recovery, and community.
+- 🎯 My long-term goal is to build a career where data, psychology, and purpose come together to help people make better decisions.
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/mark-james-meehan)
-- 📄 Resume — https://docs.google.com/document/d/1XR_mjGtknHVrJ_hst-w4OWupGMXUbP6l22CTn3fN3zw/edit?tab=t.0
-- 🌐 Portfolio — *coming soon*
+### 📫 Let's Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-mark--james--meehan-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mark-james-meehan)
+[![Resume](https://img.shields.io/badge/Resume-Google%20Docs-4285F4?style=flat&logo=googledocs&logoColor=white)](https://docs.google.com/document/d/1XR_mjGtknHVrJ_hst-w4OWupGMXUbP6l22CTn3fN3zw/edit?usp=sharing)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Emmaus%20App-FF6B6B?style=flat&logo=apple&logoColor=white)](https://emmausapps.netlify.app/)
 
 ---
 
-⭐️ Feel free to browse my repositories — I'm always open to feedback and collaboration.
+⭐️ Browse my repositories below — feedback and collaboration always welcome.
+
+---
